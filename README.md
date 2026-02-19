@@ -1,7 +1,7 @@
 
-![](./public/preview.png)
-
 # 🍿 CineVnw
+
+> EM REDESENVOLVIMENTO
 
 ## 🌟 Introdução
 
@@ -13,14 +13,15 @@ O objetivo é proporcionar uma experiência fluida e agradável, facilitando a e
 
 O projeto foi construído utilizando um stack de tecnologias moderno para garantir alta performance, escalabilidade e uma excelente experiência de desenvolvimento e usuário:
 
-- React
 - Vite
-- JavaScript
-- SCSS
-- ESLint
+- React
+- Typescript
+- Shadcn UI
+- Tailwind CSS
+- Biome + Ultracite
 - Lucide React
 - Swiper
-- The Movie Database (TMDB) (API)
+- [Server CineVnw (API)](https://github.com/tatyanepgoncalves/server_cinevnw)
 - Vercel
 
 ## ✨ Funcionalidades
@@ -35,7 +36,7 @@ O CineVnw oferece as seguintes funcionalidades principais:
 
 Abaixo estão algumas melhorias e funcionalidades planejadas para o futuro do projeto:
 
-- **Pesquisa de Filmes**: Funcionalidade de busca eficiente para encontrar qualquer filme na base de dados do TMDB.
+- **Pesquisa de Filmes**: Funcionalidade de busca eficiente para encontrar qualquer filme na base de dados do CineVnW.
 - **Detalhes do Filme**: Ao clicar em um filme, o usuário acessa a página de detalhes com sinopse completa, elenco, nota, data de lançamento e sugestões relacionadas.
 - **Navegação Rápida**: Transições de página otimizadas pelo React para uma navegação instantânea.
 - **Sistema de Favoritos**: Implementação de autenticação e possibilidade de salvar filmes favoritos.
@@ -50,7 +51,7 @@ Visualize o projeto em ação e acesse o código-fonte:
 - [🔗 Deploy](https://cinevnw.vercel.app/)
 - [🔗 Repositório](https://github.com/tatyanepgoncalves/cinevnw)
 
-<img src="./public/preview-full.png">
+> EM REDESENVOLVIMENTO
 
 ## ⚙️ Como Usar
 
@@ -107,10 +108,6 @@ yarn dev
 
 Acesse a aplicação:
 Abra seu navegador e navegue para <http://localhost:3000>.
-
-## 🙏 Agradecimentos
-
-Um agradecimento especial à [The Movie Database (TMDB)](https://www.themoviedb.org/) por fornecer a API robusta e gratuita que alimenta este projeto com dados de filmes.
 
 ### 🤝 Contribuição
 
